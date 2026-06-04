@@ -4,7 +4,7 @@ This is a derivative dataset. If any data are missing, you can use the
 instructions in the code folder to download the raw data and regenerate
 the derivatives.
 
-README
+See [code/REPRODUCE.md](code/REPRODUCE.md) for details on how to reproduce this dataset.
 
 Introduction
 ------------

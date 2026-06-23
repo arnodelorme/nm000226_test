@@ -61,7 +61,7 @@ ptyprocess==0.7.0
 pure_eval==0.2.3
 pybids==0.22.0
 pydantic==2.12.5
-pydantic-settings==2.13.1
+pydantic-settings==2.14.2
 pydantic_core==2.41.5
 pyEDFlib==0.1.42
 Pygments==2.20.0

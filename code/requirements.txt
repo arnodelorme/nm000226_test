@@ -52,7 +52,7 @@ pandas==3.0.2
 parso==0.8.6
 pathlib_abc==0.5.2
 pexpect==4.9.0
-pillow==12.2.0
+pillow==12.3.0
 platformdirs==4.9.6
 pooch==1.9.0
 prompt_toolkit==3.0.52
